@@ -11,6 +11,19 @@ Final-year engineering student at École Supérieure Polytechnique (ESP), Dakar,
 - Embedded electronics, industrial IoT and communication
 - Software architecture, secure applications and artificial intelligence
 
+## Selected projects
+
+| Project | Engineering focus |
+| --- | --- |
+| [EmbedLab Board](portfolio/embedlab-board.md) | Educational electronics and PCB design |
+| [Diambar SAFER](portfolio/diambar-safer.md) | Humanitarian robotics and system integration |
+| [EnactSpace](portfolio/enactspace.md) | Software architecture and collaborative platforms |
+| [HydroBélier Studio](portfolio/hydrobelier-studio.md) | Scientific computing and engineering software |
+| [VE-SCOPE](portfolio/ve-scope.md) | Electric mobility and energy monitoring |
+| [Air Quality Monitoring](portfolio/air-quality.md) | Embedded instrumentation |
+
+[Full project portfolio](portfolio/README.md) · [Academic engineering work](portfolio/academic-work.md)
+
 ## Selected areas of work
 
 | Area | Focus |
@@ -25,10 +38,11 @@ Final-year engineering student at École Supérieure Polytechnique (ESP), Dakar,
 
 | Domain | Tools and technologies |
 | --- | --- |
-| Programming | C, C++, Python, MATLAB, Flutter |
+| Programming | C, C++, Python, MATLAB, Dart |
 | Automation | Siemens TIA Portal, Schneider PLCs, SCADA, PID control |
 | Embedded systems | ESP32, STM32, Arduino, Raspberry Pi, embedded Linux |
 | Modelling and integration | MATLAB/Simulink, ROS, industrial communication, MQTT |
+| Software development | Flutter, web and mobile applications, APIs |
 | Engineering workflow | Git, GitHub, testing, technical documentation |
 
 ## Project portfolio
