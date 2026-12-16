@@ -4,11 +4,11 @@ Project summaries prepared for professional presentation. Source repositories re
 
 | Project | Scope | Stage |
 | --- | --- | --- |
-| Diambar SAFER | Humanitarian robotics research and multidisciplinary engineering | Prototype development |
-| EnactSpace | Digital collaboration and organizational management for Enactus ESP | Application development and deployment |
-| Kër Njomboor | Connected-home management and automation | Application development |
-| Scanma | Digital ordering and service workflows for food businesses | MVP development |
-| SenFly Sim | Civil aviation educational familiarization | Early educational prototype; not a qualified flight simulator |
+| [Diambar SAFER](diambar-safer.md) | Humanitarian robotics research and multidisciplinary engineering | Prototype development |
+| [EnactSpace](enactspace.md) | Digital collaboration and organizational management for Enactus ESP | Application development and deployment |
+| [Kër Njomboor](ker-njomboor.md) | Connected-home management and automation | Application development |
+| [Scanma](scanma.md) | Digital ordering and service workflows for food businesses | MVP development |
+| [SenFly Sim](senfly-sim.md) | Civil aviation educational familiarization | Early educational prototype; not a qualified flight simulator |
 
 ## Engineering approach
 
