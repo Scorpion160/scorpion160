@@ -31,6 +31,10 @@ Final-year engineering student at École Supérieure Polytechnique (ESP), Dakar,
 | Modelling and integration | MATLAB/Simulink, ROS, industrial communication, MQTT |
 | Engineering workflow | Git, GitHub, testing, technical documentation |
 
+## Project portfolio
+
+[Explore selected engineering projects](portfolio/README.md) — project scope, contributions and development status.
+
 ## Public repositories
 
 - [Electronic Development Board](https://github.com/Scorpion160/Electronic-Development-board)
