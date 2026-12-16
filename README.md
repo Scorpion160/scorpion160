@@ -1,62 +1,48 @@
-# 👋 Hi, I'm Cheikh Tidiane DIOP
+# Cheikh Tidiane DIOP
 
-### 🎯 Engineering Student in Automation & Electronics | Social Impact Innovation
+**Automation · Robotics · Embedded Systems · Software Engineering**
 
-Currently leading the development of an **autonomous demining robot** to secure mine-affected areas in Casamance, combining ROS-based autonomous navigation, embedded systems, and robotics.
+Final-year engineering student at École Supérieure Polytechnique (ESP), Dakar, Senegal. My work spans industrial automation, electronics, intelligent systems and software development, with an emphasis on practical engineering, reliability and applied research.
 
----
+## Engineering and research interests
 
-## 🔧 **Technologies & Expertise**
+- Control systems and industrial automation
+- Robotics, autonomous systems and cyber-physical systems
+- Embedded electronics, industrial IoT and communication
+- Software architecture, secure applications and artificial intelligence
 
-| Domain | Technologies/Skills |
-|--------|---------------------|
-| **🤖 Robotics & Automation** | PLCs (Siemens, Schneider, Allen Bradley), Industrial Controllers, Control Systems |
-| **⚡ Electronics & Embedded** | Microcontrollers (Arduino, STM32, ESP32), Raspberry Pi, Sensors, Actuators |
-| **🌐 IoT & Supervision** | SCADA, Industrial Communication, IoT Protocols (Zigbee, MQTT, Node-RED) |
-| **💻 Industrial Computing** | C/C++, Python, Matlab/Simulink, Embedded Linux |
-| **🌐 Web & Mobile Development** | Flutter (Web & Mobile Applications) |
-| **🛠️ Project Management** | Planning, Cross-functional Team Leadership, Technical Documentation |
+## Selected areas of work
 
----
+| Area | Focus |
+| --- | --- |
+| Humanitarian robotics | Control, supervision and multidisciplinary system integration |
+| Industrial automation | PLC programming, HMI, process control and simulation |
+| Connected systems | Embedded electronics, instrumentation and remote monitoring |
+| Software engineering | Web and mobile platforms, secure architecture and collaborative tools |
+| Electrical engineering | Power electronics, electrical systems and modelling |
 
-## 🚀 **Current Project: Autonomous Demining Robot**
+## Technical toolkit
 
-**Objective**: Develop a robot equipped with an articulated arm to neutralize anti-personnel and anti-tank mines in Casamance.
+| Domain | Tools and technologies |
+| --- | --- |
+| Programming | C, C++, Python, MATLAB, Flutter |
+| Automation | Siemens TIA Portal, Schneider PLCs, SCADA, PID control |
+| Embedded systems | ESP32, STM32, Arduino, Raspberry Pi, embedded Linux |
+| Modelling and integration | MATLAB/Simulink, ROS, industrial communication, MQTT |
+| Engineering workflow | Git, GitHub, testing, technical documentation |
 
-**Responsibilities**:
-- Design and integration of control-command systems
-- Development of autonomous navigation algorithms
-- Supervision of embedded systems and communication
-- Leadership of a multidisciplinary team
+## Public repositories
 
----
+- [Electronic Development Board](https://github.com/Scorpion160/Electronic-Development-board)
 
-## 🏢 **CTO at Keru Njombor**
-Providing smart home automation installations and solutions.
+Additional academic and engineering projects are maintained in private repositories. Public documentation is shared where appropriate.
 
----
+## Professional direction
 
-## 📌 **Professional Goals**
+I am interested in doctoral research opportunities and R&D collaborations in robotics, automation, embedded systems and industrial computing.
 
-- 🔍 **Internship** in automation/robotics/embedded systems
-- 🤝 **Collaboration** on innovative R&D projects
-- 🌍 **Contribute** to social impact technological solutions
+Based in Dakar, Senegal, and open to international academic and engineering collaborations.
 
----
+## Contact
 
-## 📫 **Contact Me**
-
-[![LinkedIn](https://www.linkedin.com/in/cheikh-tidiane-diop-24a564205/)
-
-💬 *Feel free to contact me to discuss automation, robotics, or social impact projects!*
-
----
-
-## 📊 **GitHub Statistics**
-
-*Currently transitioning my academic and professional projects to GitHub.*
-
-
----
-
-> *"Technical innovation only has value if it serves humanity."*
+[LinkedIn](https://www.linkedin.com/in/cheikh-tidiane-diop-24a564205/) · [GitHub](https://github.com/Scorpion160)
