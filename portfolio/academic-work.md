@@ -1,15 +1,15 @@
-# Academic engineering work
+# Electrical engineering at ESP
 
-## Overview
+**Electrical engineering · Final year (DIC3)**
 
-Electrical engineering studies at ESP Dakar, covering industrial automation, electrical power systems, power electronics, embedded systems and industrial networking. Selected work includes PLC/HMI control, PID regulation, load-flow studies and converter design.
+At École Supérieure Polytechnique in Dakar, I work on automation and power systems through design assignments, simulations and laboratory exercises.
 
-## Status and evidence
+| Study | Engineering question | Work |
+| --- | --- | --- |
+| Pump station | How should the station respond as demand changes? | Ladder logic, PID control and an operator interface in Siemens TIA Portal |
+| Five-bus network | How does power flow through the network? | MATLAB calculations of bus voltages and line flows |
+| DC converter | How do ripple and current limits affect component selection? | Buck converter sizing and calculation notes |
 
-Academic calculations, simulations and laboratory exercises are distinguished from validated industrial installations.
+The pump station work covers the control design and simulation. Testing on the physical station is a separate step.
 
-
-
-Individual contributions and supporting evidence are subject to review before publication.
-
-[Back to portfolio](README.md)
+[All projects](README.md) · [Profile](../README.md)

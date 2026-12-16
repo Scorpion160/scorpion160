@@ -1,27 +1,23 @@
-# Selected engineering projects
+# Engineering portfolio
 
-Project summaries prepared for professional presentation. Source repositories remain private.
+[Cheikh Tidiane DIOP](../README.md) · ESP Dakar
 
-| Project | Scope | Stage |
-| --- | --- | --- |
-| [Diambar SAFER](diambar-safer.md) | Humanitarian robotics research and multidisciplinary engineering | Prototype development |
-| [EnactSpace](enactspace.md) | Digital collaboration and organizational management for Enactus ESP | Application development and deployment |
-| [Kër Njomboor](ker-njomboor.md) | Connected-home management and automation | Application development |
-| [Scanma](scanma.md) | Digital ordering and service workflows for food businesses | MVP development |
-| [SenFly Sim](senfly-sim.md) | Civil aviation educational familiarization | Early educational prototype; not a qualified flight simulator |
-
-## Engineering approach
-
-Requirements, system design, iterative implementation, verification and technical documentation. Project outcomes and individual contributions should be supported by reviewed evidence before publication.
-
-No confidential architecture, operational data, credentials or unverified performance claims are included.
-
-## Electrical engineering and academic work
+## Electronics, robotics and control
 
 | Project | Focus |
 | --- | --- |
-| [EmbedLab Board](embedlab-board.md) | PCB design and educational electronics |
-| [Air Quality Monitoring System](air-quality.md) | Embedded instrumentation |
-| [VE-SCOPE](ve-scope.md) | Electric vehicle charging and energy monitoring |
-| [HydroBélier Studio](hydrobelier-studio.md) | Scientific software and hydraulic modelling |
-| [Academic engineering work](academic-work.md) | Automation, power systems and electronics |
+| [EmbedLab Board](embedlab-board.md) | Explore a teaching PCB from its annotated layout to the manufacturing files. |
+| [Air Quality Monitoring](air-quality.md) | Follow a sensor reading from an STM32 to a Python interface. |
+| [VE-SCOPE](ve-scope.md) | Plan local and remote energy monitoring for an EV charger. |
+| [Diambar SAFER](diambar-safer.md) | Coordinate a multidisciplinary robotics prototype for humanitarian work. |
+| [Electrical engineering at ESP](academic-work.md) | Study pump control, power flow and converter design. |
+
+## Engineering software and applications
+
+| Project | Focus |
+| --- | --- |
+| [HydroBélier Studio](hydrobelier-studio.md) | Explore pressure changes in a pipe network using a desktop application. |
+| [Kër Njomboor](ker-njomboor.md) | Bring local and cloud-connected home devices into one dashboard. |
+| [EnactSpace](enactspace.md) | Manage recruitment, attendance and projects at Enactus ESP. |
+| [Scanma](scanma.md) | Order from a table in a browser without creating an account. |
+| [SenFly Sim](senfly-sim.md) | Explore civil aviation resources offline in French and English. |

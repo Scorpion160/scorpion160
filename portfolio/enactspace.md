@@ -1,21 +1,11 @@
 # EnactSpace
 
-**Software engineering**
+**Web and mobile software · Enactus ESP**
 
-## Overview
+Each year, Enactus ESP recruits members and hands projects over to new student leaders. I developed EnactSpace to keep applications, attendance records, project documents and team activities available across those transitions.
 
-A digital platform supporting collaboration, membership and organizational management within Enactus ESP.
+For recruitment, I worked on the path from application submission to reviewer assessments and interview scheduling. I also documented the platform for the club’s IT team.
 
-## Contribution
+The web and mobile clients use Flutter. A Python API built with FastAPI handles requests and stores records in PostgreSQL.
 
-Software development, platform architecture and integration.
-
-## Project status
-
-Application development and deployment; individual release status is tracked separately.
-
-## Evidence and publication
-
-Photographs, demonstrations and supporting results will be added only after review and authorization. This summary does not disclose private source code, confidential design details or personal data.
-
-[Back to portfolio](README.md)
+[All projects](README.md) · [Profile](../README.md)

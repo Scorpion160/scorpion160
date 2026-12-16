@@ -1,21 +1,11 @@
 # SenFly Sim
 
-**Educational software**
+**Civil aviation education · Explorer prototype**
 
-## Overview
+I started SenFly Sim to explore how students could use introductory aviation resources with limited internet access.
 
-An early civil aviation familiarization project exploring accessible, modular educational software.
+The first browser prototype lets learners switch between French and English, browse a resource library, check sources and save their own progress. They can export that record and import it on another device.
 
-## Contribution
+Explorer supports self-study. It does not simulate flight or assess piloting skills.
 
-Project initiation, requirements and software prototyping.
-
-## Project status
-
-Early educational prototype, not a qualified flight simulator or certified training device.
-
-## Evidence and publication
-
-Photographs, demonstrations and supporting results will be added only after review and authorization. This summary does not disclose private source code, confidential design details or personal data.
-
-[Back to portfolio](README.md)
+[All projects](README.md) · [Profile](../README.md)

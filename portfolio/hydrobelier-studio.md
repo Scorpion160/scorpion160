@@ -1,15 +1,11 @@
 # HydroBélier Studio
 
-## Overview
+**Scientific computing · Internal beta 0.49**
 
-Collaborative engineering software for hydraulic transient analysis and protection sizing. Software work covers architecture, desktop interface, backend integration and reporting; hydraulic validation is a separate collaborator responsibility.
+A sudden change in flow can cause a pressure surge in a pipe network. HydroBélier Studio lets a user model the network, calculate steady-state conditions and examine how pressure changes over time.
 
-## Status and evidence
+I developed the Windows interface in Flutter, connected it to a Python calculation engine through a local FastAPI service and prepared the reporting and distribution tools. Users can export results as PDF, Excel or JSON.
 
-Internal beta; scientific and user acceptance validation are ongoing.
+My civil engineering collaborator is responsible for reviewing the hydraulic assumptions and equations. The beta is undergoing technical and user review.
 
-
-
-Individual contributions and supporting evidence are subject to review before publication.
-
-[Back to portfolio](README.md)
+[All projects](README.md) · [Profile](../README.md)

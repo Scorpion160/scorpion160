@@ -1,66 +1,34 @@
 # Cheikh Tidiane DIOP
 
-**Automation · Robotics · Embedded Systems · Software Engineering**
+**Electrical engineering · École Supérieure Polytechnique · Dakar, Senegal**
 
-Final-year engineering student at École Supérieure Polytechnique (ESP), Dakar, Senegal. My work spans industrial automation, electronics, intelligent systems and software development, with an emphasis on practical engineering, reliability and applied research.
+I'm a final-year engineering student working on embedded systems and industrial automation. I lead the Diambar SAFER robotics team and build software for people who need to monitor equipment, run simulations or coordinate a team.
 
-## Engineering and research interests
+[Portfolio](https://github.com/Scorpion160/scorpion160/blob/main/portfolio/README.md) · [Academic work](https://github.com/Scorpion160/scorpion160/blob/main/portfolio/academic-work.md) · [LinkedIn](https://www.linkedin.com/in/cheikh-tidiane-diop-24a564205/)
 
-- Control systems and industrial automation
-- Robotics, autonomous systems and cyber-physical systems
-- Embedded electronics, industrial IoT and communication
-- Software architecture, secure applications and artificial intelligence
+## EmbedLab Board
 
-## Selected projects
+<p align="center">
+  <a href="https://github.com/Scorpion160/scorpion160/blob/main/portfolio/embedlab-board.md"><img src="https://raw.githubusercontent.com/Scorpion160/Electronic-Development-board/77e5c68670780b4d3af04a3685062c7624a61e1f/figures/cover_photo.png" width="410" alt="EmbedLab Board V1.0 with a central breadboard, displays and input controls"></a>
+</p>
 
-| Project | Engineering focus |
+On this teaching board, students can read a push button, drive a display and prototype a circuit on the same board. The [annotated layout and PCB routing](https://github.com/Scorpion160/scorpion160/blob/main/portfolio/embedlab-board.md) connect the components students see in the lab to the underlying design.
+
+[Design files](https://github.com/Scorpion160/Electronic-Development-board/tree/main/hardware) · [User manual in French](https://github.com/Scorpion160/Electronic-Development-board/blob/main/docs/manuel_embedlab_board.pdf)
+
+## Selected work
+
+| Project | What I worked on |
 | --- | --- |
-| [EmbedLab Board](portfolio/embedlab-board.md) | Educational electronics and PCB design |
-| [Diambar SAFER](portfolio/diambar-safer.md) | Humanitarian robotics and system integration |
-| [EnactSpace](portfolio/enactspace.md) | Software architecture and collaborative platforms |
-| [HydroBélier Studio](portfolio/hydrobelier-studio.md) | Scientific computing and engineering software |
-| [VE-SCOPE](portfolio/ve-scope.md) | Electric mobility and energy monitoring |
-| [Air Quality Monitoring](portfolio/air-quality.md) | Embedded instrumentation |
+| [Diambar SAFER](https://github.com/Scorpion160/scorpion160/blob/main/portfolio/diambar-safer.md) | Leading a multidisciplinary humanitarian robotics project in Senegal |
+| [VE-SCOPE](https://github.com/Scorpion160/scorpion160/blob/main/portfolio/ve-scope.md) | Planning how an internship team could monitor energy use at an EV charging station |
+| [Air Quality Monitoring](https://github.com/Scorpion160/scorpion160/blob/main/portfolio/air-quality.md) | Connecting STM32 sensor readings to a Python interface |
+| [HydroBélier Studio](https://github.com/Scorpion160/scorpion160/blob/main/portfolio/hydrobelier-studio.md) | Building a desktop application for hydraulic simulations with a civil engineering collaborator |
+| [EnactSpace](https://github.com/Scorpion160/scorpion160/blob/main/portfolio/enactspace.md) | Developing recruitment and project management tools for Enactus ESP |
 
-[Full project portfolio](portfolio/README.md) · [Academic engineering work](portfolio/academic-work.md)
+## Research interests
 
-## Selected areas of work
+I'm looking for PhD opportunities in robotics, control and embedded computing. I'm particularly interested in how a controller should respond when sensor readings are noisy or delayed, and how an operator can tell what the system is doing.
 
-| Area | Focus |
-| --- | --- |
-| Humanitarian robotics | Control, supervision and multidisciplinary system integration |
-| Industrial automation | PLC programming, HMI, process control and simulation |
-| Connected systems | Embedded electronics, instrumentation and remote monitoring |
-| Software engineering | Web and mobile platforms, secure architecture and collaborative tools |
-| Electrical engineering | Power electronics, electrical systems and modelling |
-
-## Technical toolkit
-
-| Domain | Tools and technologies |
-| --- | --- |
-| Programming | C, C++, Python, MATLAB, Dart |
-| Automation | Siemens TIA Portal, Schneider PLCs, SCADA, PID control |
-| Embedded systems | ESP32, STM32, Arduino, Raspberry Pi, embedded Linux |
-| Modelling and integration | MATLAB/Simulink, ROS, industrial communication, MQTT |
-| Software development | Flutter, web and mobile applications, APIs |
-| Engineering workflow | Git, GitHub, testing, technical documentation |
-
-## Project portfolio
-
-[Explore selected engineering projects](portfolio/README.md) — project scope, contributions and development status.
-
-## Public repositories
-
-- [Electronic Development Board](https://github.com/Scorpion160/Electronic-Development-board)
-
-Additional academic and engineering projects are maintained in private repositories. Public documentation is shared where appropriate.
-
-## Professional direction
-
-I am interested in doctoral research opportunities and R&D collaborations in robotics, automation, embedded systems and industrial computing.
-
-Based in Dakar, Senegal, and open to international academic and engineering collaborations.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/cheikh-tidiane-diop-24a564205/) · [GitHub](https://github.com/Scorpion160)
+**Tools I use**  
+C/C++, Python, STM32 and ESP32 for embedded work · TIA Portal and MATLAB/Simulink for automation and modelling · Flutter, FastAPI and PostgreSQL for applications

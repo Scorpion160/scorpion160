@@ -1,15 +1,9 @@
-# Air Quality Monitoring System
+# Air Quality Monitoring
 
-## Overview
+**Embedded instrumentation · Academic prototype**
 
-Embedded environmental monitoring project involving STM32 firmware, gas sensing, temperature and humidity acquisition, serial monitoring and PCB design.
+I used an STM32 to bring together an MQ-135 gas sensor and a DHT11 temperature and humidity sensor. A Python interface displays readings sent over a serial connection. The firmware also changes LED brightness using PWM so changes are visible at the device.
 
-## Status and evidence
+The project covers firmware, PCB design and enclosure design. I use the gas sensor output to compare trends. Reporting a specific CO₂ concentration would require calibration against a reference instrument.
 
-Project documentation exists; sensor calibration and exact hardware variant require verification. Gas sensor readings are not presented as validated CO2 measurements.
-
-
-
-Individual contributions and supporting evidence are subject to review before publication.
-
-[Back to portfolio](README.md)
+[All projects](README.md) · [Profile](../README.md)

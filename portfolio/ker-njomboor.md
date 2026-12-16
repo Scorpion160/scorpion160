@@ -1,21 +1,11 @@
 # Kër Njomboor
 
-**Connected systems**
+**Home automation · Web application**
 
-## Overview
+I worked on a dashboard where residents can see devices connected through a local Home Assistant server alongside devices managed through a cloud service.
 
-A smart-home application designed to simplify the management of connected devices and home automation.
+My work connects the Flutter interface to device readings and controls. A household can invite members and manage their permissions. The application uses Dart, PostgreSQL and MQTT.
 
-## Contribution
+The web interface has been deployed. Testing across mobile devices is a separate part of the project.
 
-Technical development and integration of application and connected-system services.
-
-## Project status
-
-Application development; no unverified performance figures are claimed.
-
-## Evidence and publication
-
-Photographs, demonstrations and supporting results will be added only after review and authorization. This summary does not disclose private source code, confidential design details or personal data.
-
-[Back to portfolio](README.md)
+[All projects](README.md) · [Profile](../README.md)

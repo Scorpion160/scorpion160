@@ -1,21 +1,11 @@
 # Scanma
 
-**Software as a service**
+**Restaurant software · MVP**
 
-## Overview
+I designed a browser-based ordering flow for food businesses in Senegal. A guest scans the code at a table, browses the menu, chooses portions and options, then receives an order number without creating an account.
 
-A digital ordering and service platform intended for restaurants and small food businesses in Senegal.
+I worked on the customer interface and the ordering API. The server recalculates the total from the restaurant’s current catalogue when the guest submits an order.
 
-## Contribution
+The prototype uses Next.js, NestJS and PostgreSQL. The flow described here ends at order confirmation.
 
-Product design, software architecture and development.
-
-## Project status
-
-MVP development; planned features are not represented as released.
-
-## Evidence and publication
-
-Photographs, demonstrations and supporting results will be added only after review and authorization. This summary does not disclose private source code, confidential design details or personal data.
-
-[Back to portfolio](README.md)
+[All projects](README.md) · [Profile](../README.md)
